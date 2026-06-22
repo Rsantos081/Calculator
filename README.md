@@ -81,8 +81,6 @@ Calculator_System-main/
    - Retorna o resultado (ou uma mensagem de erro) em JSON.
 4. O front-end recebe a resposta e exibe o resultado no display, ou a mensagem de erro correspondente (`"Expressão inválida"` ou `"Divisão por zero"`).
 
-> ⚠️ **Observação:** o botão **%** existe na interface e é adicionado normalmente à expressão pelo front-end, porém o caractere `%` **não está incluído** na lista de caracteres permitidos no back-end (`0123456789+-*/.()`). Isso significa que qualquer expressão contendo `%` será rejeitada pela API com a mensagem `"Expressão inválida"`.
-
 ---
 
 ## ⚙️ Instalação e Configuração
